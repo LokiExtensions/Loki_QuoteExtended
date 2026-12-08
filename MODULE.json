@@ -42,7 +42,7 @@
     "tests": {
         "unit": 118,
         "integration": 80,
-        "functional": 0
+        "functional": 5
     },
     "module_name": "Loki_QuoteExtended",
     "composer_name": "loki-checkout/magento2-quote-extended",
